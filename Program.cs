@@ -20,6 +20,12 @@ namespace G_NET106_linq_02
             Console.WriteLine("Cheapest Price: "+cheapestPrice);
             Console.WriteLine("Most Expensive Price: "+mostExpensivePrice);
             #endregion
+
+            #region Question16
+            //Get the first product whose price is greater than $50. 
+            var firstOver50 = ProductList.First(p => p.UnitPrice > 50);
+            Console.WriteLine("First product > $50: "+firstOver50.ProductName+" "+firstOver50.UnitPrice);
+            #endregion
         }
     }
 }
